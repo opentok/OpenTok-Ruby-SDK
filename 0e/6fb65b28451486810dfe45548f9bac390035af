@@ -1,0 +1,23 @@
+spec/cassettes/OpenTok_WebSocket/receives_a_valid_response_with_opts.yml
+  s_58a4549f314578::t_7c89daff8e9c1a 8
+spec/opentok/websocket_spec.rb
+  s_58a4549f314578::t_b046412b719b85 32
+lib/opentok/websocket.rb
+  s_58a4549f314578::t_062d66f514481c 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "0e6fb65b28451486810dfe45548f9bac390035af",
+  "prompts": {},
+  "sessions": {
+    "s_58a4549f314578": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_e7c3b8d3-38b0-4caa-ab4d-d9c9f9d520a6",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
