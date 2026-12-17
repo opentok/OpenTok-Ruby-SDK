@@ -29,6 +29,7 @@ describe OpenTok::WebSocket do
       "streams" => ["123456"],
       "headers" => {"foo" => "bar"},
       "bidirectional" => true,
+      "subscription_mode" => "selected",
       "audio_transport" => {
         "transport" => "json",
         "encoding" => "base64",

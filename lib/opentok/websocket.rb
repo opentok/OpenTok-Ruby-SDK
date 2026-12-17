@@ -27,6 +27,7 @@ module OpenTok
     # @option opts [Hash] :headers (optional) A hash of key-value pairs of headers to be sent to your WebSocket server with each message,
     #        with a maximum length of 512 bytes.
     # @option opts [Boolean] :bidirectional (optional) Whether the WebSocket connection should be bidirectional.
+    # @option opts [String] :subscription_mode (optional) Controls which streams the WebSocket subscribes to. "selected" subscribes to the streams in the request, "all" subscribes to every stream and ignores the streams collection, and "none" subscribes to no streams. With "selected", a missing or empty streams collection behaves like "none"; "none" requires a bidirectional connection. If omitted, the API uses the legacy streams behavior.
     # @option opts [Integer] :audio_rate (optional) A number representing the audio sampling rate in Hz for the WebSocket stream.
     #   - Must be one of: 8000, 16000, 24000
     # @option opts [Hash] :audio_transport (optional) A hash that configures how audio is serialized on the WebSocket wire. By default, audio is sent as raw binary PCM 16-bit frames.
